@@ -69,6 +69,16 @@
       </p>
     </td>
     <td width="50%" valign="top">
+      <h3>🦀 <a href="https://github.com/VallabhPatil3078/rusty-llmproxy">rusty-llmproxy</a></h3>
+      <p>A lightweight local LLM reverse proxy, secret firewall, exact-match cache, and token cost debugger built in Rust.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+        <img src="https://img.shields.io/badge/LLM-black?style=flat-square&logo=openai&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/VallabhPatil3078/JobTrail">JobTrail</a></h3>
       <p>An intelligent job application tracker that syncs directly with Gmail to automatically detect and organize your job hunt.</p>
       <p>
@@ -77,8 +87,6 @@
         <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/VallabhPatil3078/incident-triage-agent">Incident Triage Agent</a></h3>
       <p>An AI-powered agent on Cloudflare that analyzes stack traces and proposes remediations using Llama 3.3 and Durable Objects.</p>
@@ -86,9 +94,6 @@
         <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
       </p>
-    </td>
-    <td width="50%" valign="top">
-      <!-- Empty space to maintain layout -->
     </td>
   </tr>
 </table>
